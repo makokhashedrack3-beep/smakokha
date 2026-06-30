@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHEDRACK</title>
+    <style>
+         h1 span :nth-child(6){
+            animation-delay: 0.6s;
+        }
+        @keyframes {
+            100%{
+                top:-20px;
+                text-shadow: 0 1px 0 #ccc,0 2px 0 #ccc;
+
+            }
+        }
+        body{
+            height: 100vh;
+        }
+        span{
+        font-family: "lato",sans-serif;  
+        top: 20px;
+        color: rgb(126, 10, 10); 
+        display: inline-block; 
+        font-size: 7rem; 
+        text-shadow: 0 1px #b7bb7b,0 5px 0 #b7bb7b,6px 0 transparent,0 10px 10px rgb(34, 7, 7);
+       }
+             footer{
+         
+            bottom: 0;
+            width: 100%;
+            color: aqua;
+            background: rebeccapurple;
+            padding: 60px;
+            margin: 100px 0;
+            display: fixed;
+            text-align: center;
+            border-color: brown;
+            border-radius: 20px;
+        }
+        body{
+            background-image: url(IMG_20260503_133159_505.jpg)height= "200" width= "300";
+        }
+        .whatsapp-btn{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:#25D366;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:42px;
+    text-decoration:none;
+    box-shadow:0 6px 15px rgba(0,0,0,0.25);
+    transition:0.3s ease;
+        }
+        header{
+      text-align: end;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: rgb(219, 219, 17);
+      color: white;
+      z-index: 1000;   
+      
+        }
+        button{
+            background-color: rgb(41, 138, 194);
+            border-radius: 20px;
+            color: rgb(149, 214, 18);
+            padding: 10px;
+            margin: 10px;
+            font-size: 20px; 
+            cursor: pointer; 
+            border: none;
+            margin-left: 70px;
+            justify-content: space-between;
+            text-decoration: none;
+        }
+        button :hover{
+            color: rgb(214, 214, 228);
+            background: yellow;
+            text-shadow: 0 1px 0 #b7b7b7;
+        }
+        nav :hover{
+            background-color: rgb(211, 127, 16);
+            transition-duration: 2s;
+
+        }
+        div{
+            background-color: brown;
+            border: 95%;
+            border-radius: 20px;
+            transition: cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        ul{
+            background-color: rgb(41, 138, 194);
+            border-radius: 20px;
+            color: blue;
+        
+            
+        }
+        select{
+            text-align: center;
+        }
+        h1{
+            text-align: center;
+            font-size: 15;
+            color: rgb(127, 255, 170);
+
+        }
+        th{
+            color: blue;
+            background-color: rgb(175, 164, 164);
+            padding:15px;
+            font-display:block
+        }
+        
+        .bar{
+            display: flex;
+            padding: 20px 20px;
+            margin: 20px;
+            border: 20px;
+            border-radius: 20px;
+
+        } 
+        iframe{
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+         .grade{
+            background-color: rgb(175, 164, 164);
+            border-radius: 20px;
+            color:black;
+            padding: 20px; 
+            padding-bottom: 5px;              
+        } 
+        .grade,.per{
+            display: flex;
+            padding: 15px;
+            background-image: url(IMG_20260113_134114_794.jpg);
+        }
+        .g{
+            box-sizing: border-box;
+            background-color: rgb(228, 15, 86);
+            box-shadow: inset;
+            font-size: 20px;
+            color: bisque;
+            transition-duration: 5s;
+            padding: 10px;
+            margin-block-end: 20px;
+        } 
+        footer,h4{
+            width: 100%;
+            color: rgba(68, 209, 25, 0.74);
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: auto;
+            justify-content:space-between;
+            background-repeat: no-repeat;
+        } 
+        body{
+            background-color: rgb(90, 78, 9);
+        }
+        .country{
+            text-align: center;
+            padding: 20px;
+            margin: 15px;
+            margin-bottom: 22px;
+        } 
+        .country2{
+             text-align: center;
+            padding: 20px;
+            margin: 15px;
+            background-color: rgb(21, 223, 21);
+            background-image: url(IMG_20260503_133159_505.jpg);
+            text-emphasis-color: initial;
+        } 
+        .get{
+            border-radius: 20px;
+            background-color: blue;
+            text-align: center;
+            text-decoration-color: red;
+        }
+        .search{
+            width: 330px;
+            float: left;
+            margin-left: 270px;
+        }
+        .srch{
+            font-family: 'Times New Roman';
+            width: 200px;
+            height: 40px;
+            background: transparent;
+            border: 1px solid orange;
+            margin-top: 13px;
+            color: wheat;
+            border-right: none;
+            font-size: 16px;
+            float: left;
+            padding: 10px;
+            border-bottom-left-radius: 5px;
+            border-top-left-radius: 5px;
+        }
+        .btnn{
+            width: 100%;
+            height: 40px;
+            background:orangered;
+            border: 2px solid orangered;
+            margin-top: 13px;
+            color: wheat;
+            font-size: 15px;
+            border-bottom-left-radius: 5px;
+        }
+        .btnn:focus{
+            outline: none;
+
+        }
+        .srch:focus{
+            outline: none;
+        }
+        .home{
+            box-sizing: content-box;
+            text-decoration: dodgerblue;
+            text-align: center;
+        }  
+    </style>
+</head>
+<body>
+    <header>
+           <nav class="dit">
+        <button><a href="head  &foot.html">HOME</a></button>
+        <button><a href="contact.html">ABOUT US</a></button>
+        <button><a href="contact.html">CONTACT</a></button>
+        <button><a href="#OUR IMAGES"></a> OUR IMAGES</button>  
+    </nav>
+    </header>
+    <div class="search">
+        <input class="srch" type="search" name=""placeholder="type to start">
+        <a href="#"><button class="btnn">Search</button></a>
+        </div>
+    <h1>MAKOKHA SHEDRACK WELCOMES YOU ALL</h1>
+    <h1>
+        <span>H</span>
+        <span>E</span>
+        <span>L</span>
+        <span>L</span>
+        <span>O</span>
+        <span>!</span>
+        <span><marquee behavior="" direction="">SHEDRACK</span></marquee>
+        <span>U</span>
+        <span>G</span>
+        <span>A</span>
+        <span>N</span>
+        <span>D</span>
+        <span>A</span>
+    </h1>
+    <div class="country">
+    <h1>CHOOSE THE COUNTRY OF ORIGIN</h1>
+    <h1>NATION</h1>
+   <select required>nations <ul>
+        <option value="ORIGIN COUNTRY"><h1></h1></option>
+       <option value=""><li>UGANDA</li></option> 
+       <option value=""><li>KENYA</li></option> 
+        <option value=""><li>SUDAN</li></option>
+       <option value=""><li>RWANDA</li></option> 
+       <option value=""><li>ZIBABWE</li></option> 
+        <option value=""><li>TANZANIA</li></option>
+       <option value=""><li>DR.CONGO</li></option> 
+       <option value="">ALIGERIA</option>
+       <option value="">BELGIUM</option>
+       <option value="">BURUNDI</option>
+       <option value="">CANADA</option>
+       <option value="">CHAD</option>
+       <option value="">CAMEROON</option>
+       <option value="">BRAZIL</option>
+       <option value="">BENIN</option>
+       <option value="">CENTRAL AFRICA REPUBLIC</option>
+       <option value="">COLOMBIA</option>
+       <option value="">BOTSWANA</option>
+       <option value="">OTHERS</option>
+    </ul>
+    </select>
+    </div>
+    <hr>
+    <div class="country2">
+    <h1 style="color: black; font-size: 50px;">HOME ORIGIN DISTRICT</h1>
+    
+    <br>
+    <H2>IF UGANDA PLEASE SELECT THE HOME ORIGIN </H2>
+    <select required>
+   <option value=""><p>IF UGANDA WHICH DISTRICT</p></option><br>
+    <option value="">KAMPALA</option>
+    <option value="">MUKONO</option>
+    <option value="">KAMULI</option>
+    <option value="">LIRA</option>
+    <option value="">AURA</option>
+    <option value="">BUGWERI</option>
+    <option value="">BUGIRI</option>
+    <option value="">IGANGA</option>
+    <option value="">KALIRO</option>
+    <option value="">JINJA</option>
+    <option value="">KUMI</option>
+    <option value="">TORORO</option>
+    <option value="">BUSIA</option>
+    <option value="">TESO</option>
+    <option value="">ADJUMANI</option>
+    <option value="">PAKWACHI</option>
+    <option value=""></option>
+    <option value=""></option>
+    <option value=""></option>
+    <option value="">OTHERS</option>
+    </select>
+    </div>
+    <nav>
+        <button class="g"><a href="form2.html">APPLY NOW</a></button>
+    </nav>
+<hr>
+<cite class="b">
+<h1>LIST OF STUDENTS</h1>
+<table border="4">
+<tr>
+    <th>FIRST NAME</th>
+    <th>SECOND NAME</th>
+    <th>COURSE</th>
+    <th>YEAR</th>
+    <th>INSTITUTE</th>
+</tr>
+<tr>
+<td>JOAN</td>
+<td>NAKATO</td>
+<td>BIT</td>
+<td>2023</td>
+<td>MUK</td>
+
+</tr>
+<tr>
+    <td>JOSEPH</td>
+    <td>OWORI</td>
+    <td>BNT</td>
+    <td>2025</td>
+    <td>VICTORIA</td>
+</tr>
+<tr>
+    <td>ALEX</td>
+    <td>MAKOKHA</td>
+    <td>BBA</td>
+    <td>2025</td>
+    <td>MUBS</td>
+</tr>
+</table>
+</cite>
+<hr>
+    <div class="grade">
+<h2>GET THIS LIST OF STUDENTS PERFORMED WELL</h2>
+<H3>HIGHER PERFORMERS</H3>
+<ol>
+    <ul>FIRST CLASS SUPPER
+
+    <Ol>NAKATO JOAN</Ol>
+    <Ol>BABIRYE EMMANEULLA</ol>
+    <ol>KAIRU EDSON</ol>
+    <ol>WANYAMA ANTHONY</ol>
+    <ol>ENSUEL BABI</ol>
+    <ol>NAMATENDE UNICE</ol>
+
+</ul>
+<div class="per">
+<H3>PERFORMERS</H3>
+<li>
+    <ol>MUWENGERE ABDUL</ol>
+    <ol>MAKOKHA ALEX</ol>
+    <ol>OKWARE ANTONNY</ol>
+    <ol>ONEKA JOSSY</ol>
+    <ol>NASHA ALIRA</ol>
+</li>
+</div>
+</DIV>
+<main>
+<section id="OUR IMAGES">
+<marquee behavior="" direction=""><nav class="bar" ></nav></marquee>
+<img src="0977efb0b663037f3e9fc18d9246149f.png" alt="" width="250" height="350">
+<img src="Annotation 2026-04-26 143020.png" alt="" width="250" height="350">
+<img src="35b894ac-f80c-45b7-baf9-36b56d249116_4_watermark.jpeg" alt="" width="250" height="350">
+<img src="IMG_20260217_152729_663.jpg" alt="" width="250" height="350">
+<img src="IMG_20260113_134114_794.jpg" alt="" width="250" height="350">
+</section>
+</main>
+</nav>
+</nav>
+</nav>
+</nav>
+<div>
+    <span class="home">500</span>
+    "+"
+    <div class>STUDENTS</div>
+    <div>
+        <span>50%</span>
+    <div>CERTERED FOR</div>
+    </div>
+</div>
+<div class="get">
+<section id="CONTACT">
+    <h1>LOCATION</h1>
+        <P>WE ARE LOCATED IN KAMULI MUNICIPALITY PLOT NUMBER 123564 ON BROWER ROAD</P>
+        <h1>OUR CONTACT</h1>
+        Email |  makokhashedrack3@gmail.com <br>
+    Phone No. |  0787152028 / 0746888919 <br>
+    linkedin  |   SHEDRACK MAKOKHA <br> 
+    Outlook   |  makokhashedrack12@outlook.com 
+    </section>
+    </div>
+<div class="footer">
+    </section>
+<footer>
+    <h4>© © Shedrack Makokha ℗ 2026 | We are here to help you</h4>
+    © ʭ 2026 verywhere you learn | We are ready to serve the nation <br>
+      please fill free to call us
+    <h4><a href="#">HOME</a></h4>
+    <h4><a href="#">ABOUT US</a></h4>
+    <h4><a href="#">CONTACT</a></h4>
+</footer>
+</div>
+</body>
+</html>
